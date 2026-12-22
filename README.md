@@ -1,5 +1,7 @@
 # ADMX Manager
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 **A Windows GUI tool to browse, download, and import ADMX/ADML administrative templates for Group Policy (Active Directory) or Microsoft Intune.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
